@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Mahim Mehta — MCA student, software development</title>
+  <desc id="desc">A dark navy and teal geometric banner with a code-inspired orbital illustration.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020" />
+      <stop offset="0.58" stop-color="#111a2e" />
+      <stop offset="1" stop-color="#132d3d" />
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b1c7e6" stroke-opacity="0.055" stroke-width="1" />
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" />
+      <stop offset="1" stop-color="#9af6e8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#background)" />
+  <rect width="1200" height="340" rx="22" fill="url(#glow)" />
+  <rect width="1200" height="340" rx="22" fill="url(#grid)" />
+  <path d="M24 28H1176V312H24Z" fill="none" stroke="#b1c7e6" stroke-opacity="0.12" />
+  <path d="M24 65H37M24 65V52M1176 275H1163M1176 275V288" fill="none" stroke="#5eead4" stroke-width="2" stroke-linecap="round" />
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="82" y="94" fill="#5eead4" font-size="15" font-weight="700" letter-spacing="4">MCA STUDENT  /  SOFTWARE DEVELOPMENT</text>
+    <text x="76" y="183" fill="#eef3fb" font-size="78" font-weight="700" letter-spacing="-3">MAHIM</text>
+    <text x="78" y="250" fill="url(#name)" font-size="62" font-weight="600" letter-spacing="3">MEHTA</text>
+    <path d="M82 274H495" stroke="#5eead4" stroke-opacity="0.52" />
+    <text x="82" y="305" fill="#a5b2c8" font-size="18">Learning, building, and growing through software.</text>
+  </g>
+
+  <g transform="translate(900 169)">
+    <circle r="121" fill="#5eead4" fill-opacity="0.025" stroke="#5eead4" stroke-opacity="0.16" />
+    <circle r="91" fill="none" stroke="#b1c7e6" stroke-opacity="0.16" stroke-dasharray="3 8" />
+    <ellipse rx="132" ry="48" transform="rotate(-32)" fill="none" stroke="#5eead4" stroke-opacity="0.35" />
+    <ellipse rx="132" ry="48" transform="rotate(32)" fill="none" stroke="#8ca2c2" stroke-opacity="0.28" />
+    <circle r="55" fill="#111a2e" stroke="#5eead4" stroke-opacity="0.55" />
+    <circle r="45" fill="#5eead4" fill-opacity="0.07" />
+    <text x="0" y="12" fill="#5eead4" font-family="Consolas, monospace" font-size="34" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+    <circle cx="-101" cy="-58" r="8" fill="#5eead4" />
+    <circle cx="107" cy="34" r="6" fill="#a5b2c8" />
+    <circle cx="-26" cy="-128" r="5" fill="#5eead4" />
+    <rect x="-153" y="88" width="58" height="26" rx="13" fill="#14263a" stroke="#5eead4" stroke-opacity="0.35" />
+    <text x="-124" y="106" fill="#a5b2c8" font-family="Consolas, monospace" font-size="12" text-anchor="middle">PYTHON</text>
+    <rect x="94" y="-99" width="51" height="26" rx="13" fill="#14263a" stroke="#5eead4" stroke-opacity="0.35" />
+    <text x="119.5" y="-81" fill="#a5b2c8" font-family="Consolas, monospace" font-size="12" text-anchor="middle">GIT</text>
+  </g>
+</svg>
